@@ -30,7 +30,7 @@ var Green = color.New(color.FgGreen)
 
 var Blue = color.New(color.FgBlue)
 
-var Yellow = color.New(color.BgYellow)
+var Yellow = color.New(color.FgYellow)
 
 func exitOnFailure(msg string, val interface{}, err error) {
 	Red.Printf("%s", &msg)
